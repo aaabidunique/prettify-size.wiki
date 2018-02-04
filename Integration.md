@@ -23,7 +23,7 @@ Use pom based repository for fetching plugin  i.e
 
 #### At last add plugin in your pom.xml
 
-[![JitPack](https://img.shields.io/jitpack/v/jitpack/maven-simple.svg)]()
+[![JitPack](https://img.shields.io/jitpack/v/jitpack/maven-simple.svg)](https://jitpack.io/#aaabidunique/prettify-size)
 Add this to your module's `build.gradle` file (make sure to change LATEST with the version in the JitPack badge above):
 
 ```xml
