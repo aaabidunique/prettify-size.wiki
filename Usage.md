@@ -5,5 +5,5 @@ To prettify input size.
 
 |arguments |functionName |returns
 |--- |--- |---|
-|size, shortForm |`prettify()`| String
-|size, prettifySizeUnit, shortForm |`prettify()` | String
+|size |`prettify()`| String
+|size, prettifySizeUnit, prettifyInShortForm |`prettify()` | String
