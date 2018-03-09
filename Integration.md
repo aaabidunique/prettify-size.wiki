@@ -24,21 +24,18 @@ Use pom based repository for fetching plugin  i.e
 #### At last add plugin in your pom.xml
 
 [![JitPack](https://img.shields.io/jitpack/v/jitpack/maven-simple.svg)](https://jitpack.io/#aaabidunique/prettify-size)
-Add this to your module's `build.gradle` file (make sure to change LATEST with the version in the JitPack badge above):
 
+Add this to your `pom.xml` file (make sure to change LATEST with the version in the JitPack badge above):
 ```xml
-<plugins>
-...
-    <plugin>
-    	<groupId>com.github.aaabidunique</groupId>
-    	<artifactId>prettify-size</artifactId>
-    	<version>LATEST</version>
-        	<executions>
-    			<execution>
-    			...
-    			</execution>
-    		</executions>
-	</plugin>
-	...
-</plugins>
+    <dependency>
+		<groupId>com.github.aaabidunique</groupId>
+		<artifactId>prettify-size</artifactId>
+		<version>LATEST</version>
+	</dependency>
+```
+
+or
+Add this to your `build.gradle` file (make sure to change LATEST with the version in the JitPack badge above):
+```xml
+    compile 'com.github.aaabidunique:prettify-size:LATEST'
 ```
